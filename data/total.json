@@ -1,0 +1,129 @@
+{
+  "2025-26": {
+    "above_10_lakhs": {
+      "company_count": 6,
+      "placements": [
+        {
+          "company": "Hivel",
+          "ctc_lakhs": 20,
+          "students_placed": 1
+        },
+        {
+          "company": "Neatlogos",
+          "ctc_lakhs": 19,
+          "students_placed": 1
+        },
+        {
+          "company": "CISCO",
+          "ctc_lakhs": 17,
+          "students_placed": 1
+        },
+        {
+          "company": "Pennant Technologies",
+          "ctc_lakhs": 17,
+          "students_placed": 16
+        },
+        {
+          "company": "Microsoft",
+          "ctc_lakhs": 11,
+          "students_placed": 1
+        }
+      ]
+    },
+    "below_10_and_above_5_lakhs": {
+      "company_count": 26,
+      "placements": [
+        {"company": "HPCL", "ctc_lakhs": 9.68, "students_placed": 2},
+        {"company": "TCS Prime", "ctc_lakhs": 9, "students_placed": 2},
+        {"company": "nDMatrix", "ctc_lakhs": 8, "students_placed": 19},
+        {"company": "SHM Technologies", "ctc_lakhs": 8, "students_placed": 1},
+        {"company": "HexaHealth", "ctc_lakhs": 7.5, "students_placed": 4},
+        {"company": "Reliance Industries", "ctc_lakhs": 7.5, "students_placed": 1},
+        {"company": "Code At Ramdom Pvt. Ltd", "ctc_lakhs": 7.2, "students_placed": 1},
+        {"company": "TCS", "ctc_lakhs": 7.09, "students_placed": 6},
+        {"company": "TCS NQT & Salesforce", "ctc_lakhs": 7.09, "students_placed": 42},
+        {"company": "Berger Paints", "ctc_lakhs": 7.08, "students_placed": 1},
+        {"company": "Agile Capital Services", "ctc_lakhs": 7, "students_placed": 10},
+        {"company": "Candela Technologies", "ctc_lakhs": 7, "students_placed": 3},
+        {"company": "Rupeel Fintech", "ctc_lakhs": 7, "students_placed": 1},
+        {"company": "MoSart Labs", "ctc_lakhs": 7, "students_placed": 6},
+        {"company": "Cohance", "ctc_lakhs": 6.5, "students_placed": 1},
+        {"company": "My Home Group", "ctc_lakhs": 6.5, "students_placed": 1},
+        {"company": "Swap dietetics private limited", "ctc_lakhs": 6, "students_placed": 1},
+        {"company": "Zbyte Technologies", "ctc_lakhs": 6, "students_placed": 3},
+        {"company": "MedhaServo", "ctc_lakhs": 5.43, "students_placed": 1},
+        {"company": "Efftronics", "ctc_lakhs": 5.3, "students_placed": 13, "note": "*"},
+        {"company": "Ceasefire Industries", "ctc_lakhs": 5.21, "students_placed": 3},
+        {"company": "AmpleLogic", "ctc_lakhs": 5, "students_placed": 1},
+        {"company": "Ewac Alloys", "ctc_lakhs": 5, "students_placed": 5},
+        {"company": "Nucleus Software", "ctc_lakhs": 5, "students_placed": 1},
+        {"company": "Cape Electric", "ctc_lakhs": 5, "students_placed": 12},
+        {"company": "Find", "ctc_lakhs": 5, "students_placed": 1}
+      ]
+    }
+  },
+  "2024-25": {
+    "above_10_lakhs": {
+      "company_count": 6,
+      "placements": [
+        {"company": "Catalog", "ctc_lakhs": 25, "students_placed": 2},
+        {"company": "Pennant Technologies", "ctc_lakhs": 25, "students_placed": 2},
+        {"company": "GLOBAL AI Technologies", "ctc_min_lakhs": 14, "ctc_max_lakhs": 19, "students_placed": 5},
+        {"company": "Nxt Wave Disruptive Technologies", "ctc_lakhs": 10, "students_placed": 2},
+        {"company": "Akrivia HCM", "ctc_min_lakhs": 10, "ctc_max_lakhs": 12, "students_placed": 4},
+        {"company": "VTS Enterprises India Pvt.Ltd.", "ctc_min_lakhs": 8.5, "ctc_max_lakhs": 12, "students_placed": 21}
+      ]
+    },
+    "below_10_and_above_5_lakhs": {
+      "company_count": 13,
+      "placements": [
+        {"company": "DeltaX", "ctc_lakhs": 7, "students_placed": 1},
+        {"company": "Freight Tiger", "ctc_lakhs": 7, "students_placed": 1},
+        {"company": "WPG Electronics India P. Ltd.", "ctc_min_lakhs": 6, "ctc_max_lakhs": 7, "students_placed": 1},
+        {"company": "Zithara.ai", "ctc_min_lakhs": 4.8, "ctc_max_lakhs": 7, "students_placed": 12},
+        {"company": "M2P Fintech", "ctc_lakhs": 6.5, "students_placed": 5},
+        {"company": "Blueflame Labs", "ctc_lakhs": 6, "students_placed": 2},
+        {"company": "Moschip Technologies", "ctc_lakhs": 6, "students_placed": 1},
+        {"company": "ApMosys Technologies", "ctc_min_lakhs": 4, "ctc_max_lakhs": 6, "students_placed": 8},
+        {"company": "Agumentik Group", "ctc_min_lakhs": 4, "ctc_max_lakhs": 6, "students_placed": 6},
+        {"company": "Compile IT", "ctc_min_lakhs": 4, "ctc_max_lakhs": 6, "students_placed": 1},
+        {"company": "ExcelR", "ctc_min_lakhs": 3, "ctc_max_lakhs": 6, "students_placed": 18},
+        {"company": "Medha Servo", "ctc_lakhs": 5.16, "students_placed": 2},
+        {"company": "JMAN Group", "ctc_lakhs": 5, "students_placed": 1}
+      ]
+    }
+  },
+  "2023-24": {
+    "above_10_lakhs": {
+      "company_count": 5,
+      "placements": [
+        {"company": "Pennant Technologies", "ctc_lakhs": 25, "students_placed": 12},
+        {"company": "Prolifics Corporation Ltd.", "ctc_lakhs": 20, "students_placed": 2},
+        {"company": "CISCO", "ctc_lakhs": 17, "students_placed": 1},
+        {"company": "VIBS Infosol Pvt.Ltd", "ctc_lakhs": 12, "students_placed": 4},
+        {"company": "Constient", "ctc_lakhs": 12, "students_placed": 5}
+      ]
+    },
+    "below_10_and_above_5_lakhs": {
+      "company_count": 16,
+      "placements": [
+        {"company": "TefoLOGIC", "ctc_lakhs": 8.5, "students_placed": 6},
+        {"company": "MS Square Technologies", "ctc_lakhs": 8, "students_placed": 56},
+        {"company": "ORGWare Technologies", "ctc_lakhs": 8, "students_placed": 24},
+        {"company": "Reliance Industries Ltd.", "ctc_lakhs": 7.5, "students_placed": 3},
+        {"company": "TCS – Digital", "ctc_lakhs": 7.5, "students_placed": 27},
+        {"company": "Yantranet", "ctc_lakhs": 6.5, "students_placed": 4},
+        {"company": "Lupin Limited", "ctc_lakhs": 6.1, "students_placed": 1},
+        {"company": "ExcelR", "ctc_lakhs": 6, "students_placed": 29},
+        {"company": "MosChip Technologies", "ctc_lakhs": 6, "students_placed": 2},
+        {"company": "Sopra Steria", "ctc_lakhs": 6, "students_placed": 4},
+        {"company": "GRANTLEY EDUTECH PVT LTD.", "ctc_lakhs": 6, "students_placed": 36},
+        {"company": "Efftronics", "ctc_lakhs": 5.3, "students_placed": 1},
+        {"company": "Micromatic Machine Tools Private Limited", "ctc_lakhs": 5, "students_placed": 1},
+        {"company": "Sails Software", "ctc_lakhs": 5, "students_placed": 1},
+        {"company": "Aptroid", "ctc_lakhs": 5, "students_placed": 2},
+        {"company": "Quality kiosk Technologies", "ctc_lakhs": 5, "students_placed": 2}
+      ]
+    }
+  }
+}
